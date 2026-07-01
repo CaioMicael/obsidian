@@ -1,0 +1,225 @@
+{
+  "main": {
+    "id": "3c01c54016a8230d",
+    "type": "split",
+    "children": [
+      {
+        "id": "0b39941b16d1fd88",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "56e45619620ff501",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "How mastering idempotency saved our event-driven system.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "How mastering idempotency saved our event-driven system"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "02a23f85de319412",
+    "type": "split",
+    "children": [
+      {
+        "id": "40c5b9f995f83e4f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "403c4f8046a1e499",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "e178709aa2d69b54",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "f520b4d5c1efc101",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "539ea979738e2e99",
+    "type": "split",
+    "children": [
+      {
+        "id": "7aff84d156fb0494",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c3c7bc6f3c123d12",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Tópicos/04 - Bancos de Dados.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos para 04 - Bancos de Dados"
+            }
+          },
+          {
+            "id": "ff2c8a84d7756b3f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Tópicos/04 - Bancos de Dados.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída para 04 - Bancos de Dados"
+            }
+          },
+          {
+            "id": "87e86ff349c1e523",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "c288b43190a54e29",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "67ce5c285bf27ae5",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Tópicos/04 - Bancos de Dados.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de 04 - Bancos de Dados"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "56e45619620ff501",
+  "lastOpenFiles": [
+    "Índice.md.tmp.24316.02626387d048",
+    "Índice.md.tmp.24316.bae08c418684",
+    "Índice.md.tmp.24316.f8ab5e5d7642",
+    "Tópicos/10 - Microsserviços vs Monolito.md.tmp.24316.78efc070bcb1",
+    "Tópicos/17 - Padrões de Resiliência.md.tmp.24316.25c465df7e30",
+    "Tópicos/08 - CAP Theorem e Sistemas Distribuídos.md.tmp.24316.09977f1ba7f3",
+    "Tópicos/08 - CAP Theorem e Sistemas Distribuídos.md.tmp.24316.011057a8f4c6",
+    "Tópicos/07 - Filas de Mensagens.md.tmp.24316.3a080775c277",
+    "Tópicos/07 - Filas de Mensagens.md.tmp.24316.76ec95bc0892",
+    "Tópicos/15 - Arquitetura Orientada a Eventos (EDA).md.tmp.24316.e28977e124e0",
+    "Tópicos/15 - Arquitetura Orientada a Eventos (EDA).md.tmp.24316.1a6d0fc8e348",
+    "Tópicos/29 - 28 Conceitos Essenciais (Referência).md",
+    "Tópicos/28 - Arquitetura Pragmática (camadas que sobram).md",
+    "Tópicos/27 - Escalando .NET para 1M de Usuários.md",
+    "Tópicos/26 - Exemplo Prático - Debit Card Processing.md",
+    "Tópicos/25 - Exemplo Prático - Payment Gateway.md",
+    "Tópicos/24 - Idempotência e Deduplicação.md",
+    "Tópicos/23 - Kafka vs RabbitMQ.md",
+    "Tópicos/22 - Autenticação e Autorização.md",
+    "Tópicos/21 - Rate Limiting.md",
+    "Event-Driven Architecture - Do’s and Don’ts (with C# Examples).md",
+    "How mastering idempotency saved our event-driven system.md",
+    "Kafka vs RabbitMQ — Why One Is 10× Faster and the Other Won’t Admit It.md",
+    "28 Core System Design Concepts, Explained Through the Failures They Prevent.md",
+    "We Hit 1M Users — Here’s What Broke First in Our .NET System.md",
+    "Token, Session, Cookie, JWT, OAuth2 , I can’t tell the difference!.md",
+    "Designing a Debit Card Processing System - PIN Authentication, Bank Integration and Real-Time Balance Checks.md",
+    "Rate Limiting System Design - Algorithms, Trade-offs and Best Practices.md",
+    "Designing a Payment Gateway System - Multi-Provider Aggregation, Smart Routing and Merchant Onboarding.md",
+    "The Architecture Layer Senior .NET Developers Remove — But Juniors Keep Defending.md",
+    "Tópicos/12 - Framework de Design.md",
+    "Tópicos/20 - Exemplo Prático - Job Scheduler.md",
+    "Tópicos/19 - Saga Pattern.md",
+    "System Design - Design a Job Scheduler.md",
+    "Microservices Patterns - SAGA Pattern.md",
+    "Tópicos/04 - Bancos de Dados.md"
+  ]
+}
