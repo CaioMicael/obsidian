@@ -492,7 +492,6 @@ Press enter or click to view image in full size
 **API Key Structure:**
 
 Format: sk_live_<random_32_chars> or sk_test_<random_32_chars>  
-Example: sk_live_a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6
 
 **API key generation:** Cryptographically secure random string (e.g. 32 chars) → prefix `sk_live_` or `sk_test_` → store SHA256 hash only → return plain key once.
 

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "How mastering idempotency saved our event-driven system.md",
+                "file": "Designing a Payment Gateway System - Multi-Provider Aggregation, Smart Routing and Merchant Onboarding.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "How mastering idempotency saved our event-driven system"
+              "title": "Designing a Payment Gateway System - Multi-Provider Aggregation, Smart Routing and Merchant Onboarding"
             }
           }
         ]
@@ -185,6 +185,8 @@
   },
   "active": "56e45619620ff501",
   "lastOpenFiles": [
+    "Designing a Payment Gateway System - Multi-Provider Aggregation, Smart Routing and Merchant Onboarding.md",
+    "How mastering idempotency saved our event-driven system.md",
     "Índice.md.tmp.24316.02626387d048",
     "Índice.md.tmp.24316.bae08c418684",
     "Índice.md.tmp.24316.f8ab5e5d7642",
@@ -195,7 +197,6 @@
     "Tópicos/07 - Filas de Mensagens.md.tmp.24316.3a080775c277",
     "Tópicos/07 - Filas de Mensagens.md.tmp.24316.76ec95bc0892",
     "Tópicos/15 - Arquitetura Orientada a Eventos (EDA).md.tmp.24316.e28977e124e0",
-    "Tópicos/15 - Arquitetura Orientada a Eventos (EDA).md.tmp.24316.1a6d0fc8e348",
     "Tópicos/29 - 28 Conceitos Essenciais (Referência).md",
     "Tópicos/28 - Arquitetura Pragmática (camadas que sobram).md",
     "Tópicos/27 - Escalando .NET para 1M de Usuários.md",
@@ -206,14 +207,12 @@
     "Tópicos/22 - Autenticação e Autorização.md",
     "Tópicos/21 - Rate Limiting.md",
     "Event-Driven Architecture - Do’s and Don’ts (with C# Examples).md",
-    "How mastering idempotency saved our event-driven system.md",
     "Kafka vs RabbitMQ — Why One Is 10× Faster and the Other Won’t Admit It.md",
     "28 Core System Design Concepts, Explained Through the Failures They Prevent.md",
     "We Hit 1M Users — Here’s What Broke First in Our .NET System.md",
     "Token, Session, Cookie, JWT, OAuth2 , I can’t tell the difference!.md",
     "Designing a Debit Card Processing System - PIN Authentication, Bank Integration and Real-Time Balance Checks.md",
     "Rate Limiting System Design - Algorithms, Trade-offs and Best Practices.md",
-    "Designing a Payment Gateway System - Multi-Provider Aggregation, Smart Routing and Merchant Onboarding.md",
     "The Architecture Layer Senior .NET Developers Remove — But Juniors Keep Defending.md",
     "Tópicos/12 - Framework de Design.md",
     "Tópicos/20 - Exemplo Prático - Job Scheduler.md",
